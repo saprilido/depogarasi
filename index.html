@@ -85,7 +85,7 @@
         /* Section 1: Hero Carousel */
         .hero-carousel {
             position: relative;
-            height: 600px;
+            height: 500px;
             overflow: hidden;
             display: flex;
             align-items: center;
@@ -229,12 +229,12 @@
         /* Section 7: Footer Detail */
         footer {
             background-color: #333333; /* Warna diubah menjadi abu-abu */
-            padding: 40px 20px;
+            padding: 20px 10px;
             text-align: left;
             color: var(--text-light);
         }
 
-        .contact-item { margin-bottom: 10px; font-size: 10pt; color: #aaa; }
+        .contact-item { margin-bottom: 6px; font-size: 10pt; color: #aaa; }
         .contact-item b { color: var(--primary-orange); }
 
 
@@ -276,7 +276,7 @@
 
 <div class="container">
     <div class="logo-space">
-    <a href="index.html">
+    <a href="index">
         <img src="logo-depogarasi.png" 
              alt="Logo Depo Garasi Indonesia" 
              style="height: 45px; width: auto; object-fit: contain;">
@@ -357,7 +357,7 @@
         <h2>DAPATKAN SEKARANG</h2>
         <p>Pengiriman aman dengan ekstra packaging dari Bekasi.</p>
         <a href="javascript:void(0);" onclick="openTokopedia()" class="btn btn-tokopedia">Pesan via Tokopedia</a>
-        <a href="javascript:void(0);" onclick="openShopee()" class="btn btn-shopee" class="btn btn-shopee">Pesan via Shopee</a>
+        <a href="javascript:void(0);" onclick="openShopee()" class="btn btn-shopee">Pesan via Shopee</a>
     </section>
 
     <footer>
@@ -369,13 +369,13 @@
 </div>
 
         <p style="color: var(--primary-orange); font-weight: 900; margin-bottom: 10px; font-size: 14pt;">DEPO GARASI INDONESIA</p>
-        <div class="contact-item"><b>Alamat:</b> Jl. Taman Harapan Baru, Medan Satria, Pejuang, Bekasi.</div>
+        <div class="contact-item"><b>Alamat:</b> Jl. Taman Harapan Baru, Medan Satria, Bekasi.</div>
         <div class="contact-item"><b>WhatsApp:</b> (+62) 819-0877-5817</div>
         <div class="contact-item"><b>Email:</b> garasidepo@gmail.com</div>
         <div class="contact-item"><b>Operasional:</b> Senin-Sabtu 09:00-17:00</div>
         
-        <p style="font-size: 7pt; color: #555; text-align: center; margin-top: 30px; border-top: 1px solid #111; padding-top: 15px;">
-            Copyright 2026 @ Depo Garasi | Official Distributor MAKEPaint<br>
+        <p style="font-size: 8pt; color: #aaa; text-align: center; margin-top: 30px; border-top: 1px solid #111; padding-top: 15px;">
+            Copyright 2026 @ Depo Garasi | Store Distributor MAKEPaint<br>
             Data teknis merujuk pada website makepaint.co.id
         </p>
     </footer>
@@ -392,10 +392,9 @@
         slides[currentSlide].classList.add('active');
     }
 
-    // Interval diatur ke 4000 milidetik (2 detik)
+    // Interval diatur ke 4000 milidetik (4 detik)
     setInterval(nextSlide, 4000);
 
-<script>
     // Fungsi Direct ke Tokopedia
     function openTokopedia() {
         // Link untuk membuka aplikasi langsung
@@ -427,8 +426,6 @@
             window.location.href = webUrl;
         }, 1500);
     }
-</script>
-
 </script>
 
 </body>
