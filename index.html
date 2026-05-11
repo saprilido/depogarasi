@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     
-    <title>Depo Garasi - Pernis Sultan Harga Bengkel | MAKEPaint MS41 Original</title>
+    <title>Depo Garasi - Coating Sultan Harga Bengkel | MAKEPaint MS41 Original</title>
 
 <link rel="icon" type="image/png" href="favicon.png">
     <link rel="apple-touch-icon" href="favicon.png">
@@ -78,16 +78,51 @@
             text-align: center;
         }
 
-        h1 { font-size: 24pt; color: var(--primary-orange); margin-bottom: 10px; font-weight: 800; }
+        h1 { font-size: 26pt; color: #ffffff; margin-bottom: 10px; font-weight: 800; }
         h2 { font-size: 18pt; margin-bottom: 20px; font-weight: 700; }
         p { font-size: 11pt; margin-bottom: 15px; }
 
-        /* Section 1: Hero */
-        .hero {
-            background: linear-gradient(rgba(35,35,35,0.6), rgba(35,35,35,0.8)), url('https://picsum.photos/seed/paint/480/600');
+        /* Section 1: Hero Carousel */
+        .hero-carousel {
+            position: relative;
+            height: 600px;
+            overflow: hidden;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            border-bottom: 5px solid var(--primary-orange);
+        }
+
+        .slides {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+				background-color: #000000;
+        }
+
+        .slide {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
             background-size: cover;
             background-position: center;
-            border-bottom: 5px solid var(--primary-orange);
+            opacity: 0;
+            transition: opacity 1s ease-in-out;
+        }
+
+        .slide.active {
+            opacity: 1;
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 10;
+            padding: 20px;
         }
 
         .badge {
@@ -193,7 +228,7 @@
 
         /* Section 7: Footer Detail */
         footer {
-            background-color: #000000;
+            background-color: #333333; /* Warna diubah menjadi abu-abu */
             padding: 40px 20px;
             text-align: left;
             color: var(--text-light);
@@ -201,6 +236,39 @@
 
         .contact-item { margin-bottom: 10px; font-size: 10pt; color: #aaa; }
         .contact-item b { color: var(--primary-orange); }
+
+
+/* Animasi Shadow Fade In - Fade Out */
+@keyframes glow {
+    0% {
+        /* Bayangan putih tipis */
+        box-shadow: 0 0 8px rgba(255, 255, 255, 0.3);
+    }
+    50% {
+        /* Pendaran putih yang jelas namun tidak terlalu lebar */
+        box-shadow: 0 0 18px rgba(255, 255, 255, 0.7);
+    }
+    100% {
+        box-shadow: 0 0 8px rgba(255, 255, 255, 0.3);
+    }
+}
+
+/* Terapkan ke kelas .btn */
+.btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 18px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: 800;
+    margin: 15px 0;
+    font-size: 12pt;
+    color: white;
+    /* Tambahkan baris di bawah ini */
+    animation: glow 2s infinite ease-in-out;
+}
+
 
     </style>
 </head>
@@ -216,14 +284,23 @@
 </div>
 
 
-    <section class="hero">
-        <div class="badge">5 YEARS GUARANTEE ★ PREMIUM QUALITY</div>
-        <h1>MAKEPaint</h1>
-        <h2 style="color: white; font-size: 16pt;">PERNIS SULTAN, HARGA BENGKEL</h2>
-        <p>Distributor resmi produk MAKEPaint Original premium paint product.</p>
-        <div style="margin-top: 30px;">
-            <a href="LINK_TOKOPEDIA_KAMU" class="btn btn-tokopedia">Beli di Tokopedia</a>
-            <a href="LINK_SHOPEE_KAMU" class="btn btn-shopee">Beli di Shopee</a>
+    <section class="hero-carousel">
+        <div class="slides">
+            <div class="slide active" style="background-image: linear-gradient(rgba(35,35,35,0.6), rgba(35,35,35,0.8)), url('https://ik.imagekit.io/aify/depogarasi/depogarasi-8.webp');"></div>
+            <div class="slide" style="background-image: linear-gradient(rgba(35,35,35,0.6), rgba(35,35,35,0.8)), url('https://ik.imagekit.io/aify/depogarasi/depogarasi-9.webp');"></div>
+            <div class="slide" style="background-image: linear-gradient(rgba(35,35,35,0.6), rgba(35,35,35,0.8)), url('https://ik.imagekit.io/aify/depogarasi/depogarasi-10.webp');"></div>
+            <div class="slide" style="background-image: linear-gradient(rgba(35,35,35,0.6), rgba(35,35,35,0.8)), url('https://ik.imagekit.io/aify/depogarasi/depogarasi-7.webp');"></div>
+        </div>
+
+        <div class="hero-content">
+            <div class="badge">5 YEARS GUARANTEE ★ PREMIUM QUALITY</div>
+            <h1>MAKEPaint</h1>
+            <h2 style="color: white; font-size: 16pt;">COATING SULTAN, HARGA BENGKEL</h2>
+            <p>Distributor produk MAKEPaint original clear coat & premium paint product.</p>
+            <div style="margin-top: 30px;">
+                <a href="javascript:void(0);" onclick="openTokopedia()" class="btn btn-tokopedia">Beli di Tokopedia</a>
+                <a href="javascript:void(0);" onclick="openShopee()" class="btn btn-shopee">Beli di Shopee</a>
+            </div>
         </div>
     </section>
 
@@ -245,33 +322,42 @@
 
     <section class="implementation">
         <h2>HASIL APLIKASI</h2>
-        <p>Efek Wet Look maksimal untuk kendaraan Kamu.</p>
+        <p>MAKEPaint banyak diaplikasikan di berbagai media industrial.</p>
         <div class="grid">
-            <a href="https://picsum.photos/seed/car1/800" target="_blank"><img src="https://picsum.photos/seed/car1/400" alt="Hasil Cat 1"></a>
-            <a href="https://picsum.photos/seed/car2/800" target="_blank"><img src="https://picsum.photos/seed/car2/400" alt="Hasil Cat 2"></a>
-            <a href="https://picsum.photos/seed/car3/800" target="_blank"><img src="https://picsum.photos/seed/car3/400" alt="Hasil Cat 3"></a>
-            <a href="https://picsum.photos/seed/car4/800" target="_blank"><img src="https://picsum.photos/seed/car4/400" alt="Hasil Cat 4"></a>
-            <a href="https://picsum.photos/seed/car5/800" target="_blank"><img src="https://picsum.photos/seed/car5/400" alt="Hasil Cat 5"></a>
-            <a href="https://picsum.photos/seed/car6/800" target="_blank"><img src="https://picsum.photos/seed/car6/400" alt="Hasil Cat 6"></a>
+            <a href="https://ik.imagekit.io/aify/depogarasi/depogarasi-1.webp" target="_blank"><img src="https://ik.imagekit.io/aify/depogarasi/depogarasi-1.webp" alt="Hasil Cat 1"></a>
+
+            <a href="https://ik.imagekit.io/aify/depogarasi/depogarasi-6.webp" target="_blank"><img src="https://ik.imagekit.io/aify/depogarasi/depogarasi-6.webp" alt="Hasil Cat 2"></a>
+
+            <a href="https://ik.imagekit.io/aify/depogarasi/depogarasi-5.webp" target="_blank"><img src="https://ik.imagekit.io/aify/depogarasi/depogarasi-5.webp" alt="Hasil Cat 3"></a>
+
+            <a href="https://ik.imagekit.io/aify/depogarasi/depogarasi-4.webp" target="_blank"><img src="https://ik.imagekit.io/aify/depogarasi/depogarasi-4.webp" alt="Hasil Cat 4"></a>
+
+            <a href="https://ik.imagekit.io/aify/depogarasi/depogarasi-3.webp" target="_blank"><img src="https://ik.imagekit.io/aify/depogarasi/depogarasi-3.webp" alt="Hasil Cat 5"></a>
+
+            <a href="https://ik.imagekit.io/aify/depogarasi/depogarasi-2.webp" target="_blank"><img src="https://ik.imagekit.io/aify/depogarasi/depogarasi-2.webp" alt="Hasil Cat 6"></a>
         </div>
     </section>
 
     <section class="partners">
-        <h2>PARTNER & SERTIFIKASI</h2>
-        <p>Dipercaya oleh bengkel profesional di seluruh Indonesia.</p>
+        <h2>PARTNERS</h2>
+        <p>MAKEPaint dipercaya oleh brand profesional di Indonesia.</p>
         <div class="grid">
-            <a href="https://picsum.photos/seed/p1/800" target="_blank"><img src="https://picsum.photos/seed/p1/400" alt="Partner 1"></a>
-            <a href="https://picsum.photos/seed/p2/800" target="_blank"><img src="https://picsum.photos/seed/p2/400" alt="Partner 2"></a>
-            <a href="https://picsum.photos/seed/p3/800" target="_blank"><img src="https://picsum.photos/seed/p3/400" alt="Partner 3"></a>
-            <a href="https://picsum.photos/seed/p4/800" target="_blank"><img src="https://picsum.photos/seed/p4/400" alt="Partner 4"></a>
+            <a href="https://ik.imagekit.io/aify/depogarasi/depogarasi-11.webp" target="_blank"><img src="https://ik.imagekit.io/aify/depogarasi/depogarasi-11.webp" alt="Partner 1"></a>
+
+            <a href="https://ik.imagekit.io/aify/depogarasi/depogarasi-12.webp" target="_blank"><img src="https://ik.imagekit.io/aify/depogarasi/depogarasi-12.webp" alt="Partner 2"></a>
+
+            <a href="https://ik.imagekit.io/aify/depogarasi/depogarasi-13.webp" target="_blank"><img src="https://ik.imagekit.io/aify/depogarasi/depogarasi-13.webp" alt="Partner 3"></a>
+
+            <a href="https://ik.imagekit.io/aify/depogarasi/depogarasi-14.webp" target="_blank"><img src="https://ik.imagekit.io/aify/depogarasi/depogarasi-14.webp" alt="Partner 4"></a>
+
         </div>
     </section>
 
     <section class="cta-section">
-        <h2>UPGRADE SEKARANG</h2>
+        <h2>DAPATKAN SEKARANG</h2>
         <p>Pengiriman aman dengan ekstra packaging dari Bekasi.</p>
-        <a href="LINK_TOKOPEDIA_KAMU" class="btn btn-tokopedia">Pesan via Tokopedia</a>
-        <a href="LINK_SHOPEE_KAMU" class="btn btn-shopee">Pesan via Shopee</a>
+        <a href="javascript:void(0);" onclick="openTokopedia()" class="btn btn-tokopedia">Pesan via Tokopedia</a>
+        <a href="javascript:void(0);" onclick="openShopee()" class="btn btn-shopee" class="btn btn-shopee">Pesan via Shopee</a>
     </section>
 
     <footer>
@@ -294,6 +380,56 @@
         </p>
     </footer>
 </div>
+
+<script>
+    let currentSlide = 0;
+    const slides = document.querySelectorAll('.slide');
+    const totalSlides = slides.length;
+
+    function nextSlide() {
+        slides[currentSlide].classList.remove('active');
+        currentSlide = (currentSlide + 1) % totalSlides;
+        slides[currentSlide].classList.add('active');
+    }
+
+    // Interval diatur ke 4000 milidetik (2 detik)
+    setInterval(nextSlide, 4000);
+
+<script>
+    // Fungsi Direct ke Tokopedia
+    function openTokopedia() {
+        // Link untuk membuka aplikasi langsung
+        var appScheme = "tokopedia://tk.tokopedia.com/ZS9svUSMe/"; 
+        // Link standar jika aplikasi tidak ada
+        var webUrl = "https://tk.tokopedia.com/ZS9svUSMe/"; 
+
+        // Coba buka aplikasi
+        window.location.href = appScheme;
+
+        // Jika dalam 1.5 detik aplikasi tidak terbuka, arahkan ke website
+        setTimeout(function() {
+            window.location.href = webUrl;
+        }, 1500);
+    }
+
+    // Fungsi Direct ke Shopee
+    function openShopee() {
+        // Link untuk membuka aplikasi langsung (Menggunakan URI Scheme Shopee)
+        var appScheme = "shopeeid://shopee.co.id/depogarasi"; 
+        // Link standar jika aplikasi tidak ada
+        var webUrl = "https://shopee.co.id/depogarasi"; 
+
+        // Coba buka aplikasi
+        window.location.href = appScheme;
+
+        // Jika dalam 1.5 detik aplikasi tidak terbuka, arahkan ke website
+        setTimeout(function() {
+            window.location.href = webUrl;
+        }, 1500);
+    }
+</script>
+
+</script>
 
 </body>
 </html>
