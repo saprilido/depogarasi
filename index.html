@@ -382,6 +382,7 @@
 </div>
 
 <script>
+    // --- Bagian Animasi Carousel ---
     let currentSlide = 0;
     const slides = document.querySelectorAll('.slide');
     const totalSlides = slides.length;
@@ -391,40 +392,51 @@
         currentSlide = (currentSlide + 1) % totalSlides;
         slides[currentSlide].classList.add('active');
     }
-
     // Interval diatur ke 4000 milidetik (4 detik)
     setInterval(nextSlide, 4000);
 
-    // Fungsi Direct ke Tokopedia
+
+    // --- Bagian Tombol Tokopedia ---
     function openTokopedia() {
-        // Link untuk membuka aplikasi langsung
-        var appScheme = "tokopedia://tk.tokopedia.com/ZS9svUSMe/"; 
-        // Link standar jika aplikasi tidak ada
+        // Deteksi apakah pengunjung pakai Android
+        var isAndroid = /android/i.test(navigator.userAgent || navigator.vendor || window.opera);
         var webUrl = "https://tk.tokopedia.com/ZS9svUSMe/"; 
 
-        // Coba buka aplikasi
-        window.location.href = appScheme;
-
-        // Jika dalam 1.5 detik aplikasi tidak terbuka, arahkan ke website
-        setTimeout(function() {
+        if (isAndroid) {
+            // Trik khusus Android agar link pendek terbaca di aplikasi Tokopedia
+            window.location.href = "intent://tk.tokopedia.com/ZS9svUSMe/#Intent;scheme=https;package=com.tokopedia.tkpd;end";
+            
+            // Fallback jika tidak punya app Tokopedia
+            setTimeout(function() {
+                window.location.href = webUrl;
+            }, 1500);
+        } else {
+            // Untuk iPhone (iOS) atau PC, biarkan web Tokopedia yang otomatis membuka aplikasinya
             window.location.href = webUrl;
-        }, 1500);
+        }
     }
 
-    // Fungsi Direct ke Shopee
+
+    // --- Bagian Tombol Shopee ---
     function openShopee() {
-        // Link untuk membuka aplikasi langsung (Menggunakan URI Scheme Shopee)
-        var appScheme = "shopeeid://shopee.co.id/depogarasi"; 
-        // Link standar jika aplikasi tidak ada
+        var isAndroid = /android/i.test(navigator.userAgent || navigator.vendor || window.opera);
         var webUrl = "https://shopee.co.id/depogarasi"; 
 
-        // Coba buka aplikasi
-        window.location.href = appScheme;
-
-        // Jika dalam 1.5 detik aplikasi tidak terbuka, arahkan ke website
-        setTimeout(function() {
-            window.location.href = webUrl;
-        }, 1500);
+        if (isAndroid) {
+            // Trik Intent untuk Shopee Android
+            window.location.href = "intent://shopee.co.id/depogarasi#Intent;scheme=https;package=com.shopee.id;end";
+            
+            setTimeout(function() {
+                window.location.href = webUrl;
+            }, 1500);
+        } else {
+            // Trik URL Scheme untuk iPhone (iOS)
+            window.location.href = "shopeeid://shopee.co.id/depogarasi";
+            
+            setTimeout(function() {
+                window.location.href = webUrl;
+            }, 1500);
+        }
     }
 </script>
 
