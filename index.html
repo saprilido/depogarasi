@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title>Depo Garasi - Pernis Sultan Harga Bengkel | MAKEPaint MS41 Original</title>
+    <meta name="description" content="Distributor MAKEPaint MS41 di Bekasi. Pernis sultan harga bengkel dengan hasil wet look, anti gores (High Nail Hardness), dan cepat kering. Pesan sekarang!">
+    <meta name="keywords" content="pernis mobil, pernis motor, clear coat mobil, pernis makepaint ms41, makepaint bekasi, depo garasi, pernis sultan, harga pernis bengkel, pernis anti gores, pernis wet look, pernis cepat kering, cat otomotif bekasi, distributor makepaint indonesia, pernis tahan bensin, clear coat 4:1">
+    <meta name="robots" content="index, follow">
+    <meta name="author" content="Depo Garasi">
+
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://depogarasi.web.id/">
+    <meta property="og:title" content="Depo Garasi - Pernis Sultan Harga Bengkel">
+    <meta property="og:description" content="Dapatkan hasil kilap maksimal (Wet Look) dengan MAKEPaint MS41. Distributor resmi Bekasi, pengiriman aman ke seluruh Indonesia.">
+    <meta property="og:image" content="https://picsum.photos/seed/depogarasi/1200/630">
+
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:title" content="Depo Garasi - Pernis Sultan Harga Bengkel">
+    <meta property="twitter:description" content="Pernis premium MAKEPaint MS41. Anti gores, tahan bensin, dan cepat kering. Cek promonya di Tokopedia & Shopee!">
+
+    <style>
+        :root {
+            --primary-orange: #ff7e00;
+            --light-orange: #fff0e0;   /* Oranye Muda (Section Keunggulan) */
+            --v-light-orange: #fffaf5; /* Oranye Lebih Muda (Section Hasil Aplikasi) */
+            --partner-orange: #fff5ec; /* Oranye Partner */
+            --charcoal: #232323;
+            --text-dark: #2d2d2d;
+            --text-light: #f4f4f4;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+        }
+
+        body {
+            background-color: var(--charcoal);
+            color: var(--text-light);
+            line-height: 1.5;
+        }
+
+        .container {
+            max-width: 480px;
+            margin: 0 auto;
+            box-shadow: 0 0 20px rgba(0,0,0,0.5);
+            background-color: white;
+        }
+
+        /* 1. Header Logo Space (Warna Oranye) */
+        .logo-space {
+            width: 100%;
+            height: 100px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background-color: var(--primary-orange);
+        }
+
+        .logo-placeholder {
+            border: 2px dashed rgba(255,255,255,0.5);
+            padding: 10px 20px;
+            color: white;
+            font-size: 9pt;
+            text-transform: uppercase;
+        }
+
+        section {
+            padding: 50px 20px;
+            text-align: center;
+        }
+
+        h1 { font-size: 24pt; color: var(--primary-orange); margin-bottom: 10px; font-weight: 800; }
+        h2 { font-size: 18pt; margin-bottom: 20px; font-weight: 700; }
+        p { font-size: 11pt; margin-bottom: 15px; }
+
+        /* Section 1: Hero */
+        .hero {
+            background: linear-gradient(rgba(35,35,35,0.6), rgba(35,35,35,0.8)), url('https://picsum.photos/seed/paint/480/600');
+            background-size: cover;
+            background-position: center;
+            border-bottom: 5px solid var(--primary-orange);
+        }
+
+        .badge {
+            background: var(--primary-orange);
+            color: black;
+            padding: 6px 12px;
+            font-weight: 900;
+            border-radius: 4px;
+            display: inline-block;
+            margin-bottom: 15px;
+            font-size: 9pt;
+        }
+
+        /* Section 2: Keunggulan (Warna Oranye Muda) */
+        .features {
+            background-color: var(--light-orange);
+            color: var(--text-dark);
+        }
+
+        .feature-card {
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            margin-bottom: 15px;
+            text-align: left;
+            border-left: 5px solid var(--primary-orange);
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+        }
+
+        .feature-card h3 { color: var(--primary-orange); font-size: 13pt; margin-bottom: 5px; }
+
+        /* Section 3: Hasil Aplikasi (Warna Lebih Muda) */
+        .implementation {
+            background-color: var(--v-light-orange);
+            color: var(--text-dark);
+        }
+
+        .implementation h2 { color: var(--primary-orange); }
+
+        /* Section 4: Partner & Sertifikasi (Pindahan - Warna Peach) */
+        .partners {
+            background-color: var(--partner-orange);
+            color: var(--text-dark);
+            border-top: 1px solid #ffe0c2;
+        }
+
+        /* Grid Gambar Clickable */
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 12px;
+            margin-top: 20px;
+        }
+
+        .grid a {
+            display: block;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        .grid img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+            transition: transform 0.3s;
+        }
+
+        .grid img:hover { transform: scale(1.05); }
+
+        /* Section 5: CTA */
+        .cta-section {
+            background: linear-gradient(135deg, #ff7e00, #e67200);
+            color: white;
+        }
+
+        .btn {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 18px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 800;
+            margin: 15px 0;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+            font-size: 12pt;
+            color: white;
+        }
+
+        .btn-tokopedia { background-color: #42b549; }
+        .btn-shopee { background-color: #ee4d2d; }
+
+        /* Section 6: Footer Logo Space */
+        .footer-logo-space {
+            height: 80px;
+            margin-bottom: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: flex-start;
+        }
+
+        /* Section 7: Footer Detail */
+        footer {
+            background-color: #000000;
+            padding: 40px 20px;
+            text-align: left;
+            color: var(--text-light);
+        }
+
+        .contact-item { margin-bottom: 10px; font-size: 10pt; color: #aaa; }
+        .contact-item b { color: var(--primary-orange); }
+
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="logo-space">
+        <div class="logo-placeholder">Masukkan Logo Header Kamu</div>
+    </div>
+
+    <section class="hero">
+        <div class="badge">5 YEARS GUARANTEE ★ PREMIUM QUALITY</div>
+        <h1>DEPO GARASI</h1>
+        <h2 style="color: white; font-size: 16pt;">PERNIS SULTAN, HARGA BENGKEL</h2>
+        <p>Distributor resmi produk MAKEPaint Original premium paint product.</p>
+        <div style="margin-top: 30px;">
+            <a href="LINK_TOKOPEDIA_KAMU" class="btn btn-tokopedia">Beli di Tokopedia</a>
+            <a href="LINK_SHOPEE_KAMU" class="btn btn-shopee">Beli di Shopee</a>
+        </div>
+    </section>
+
+    <section class="features">
+        <h2>KEUNGGULAN MAKEPAINT</h2>
+        <div class="feature-card">
+            <h3>High Nail Hardness</h3>
+            <p>Lapisan super keras! Sangat tahan terhadap goresan halus dan bekas kuku.</p>
+        </div>
+        <div class="feature-card">
+            <h3>Quick Dry & Dust Free</h3>
+            <p>Bebas debu hanya dalam 10-20 menit, menghemat waktu pengerjaan bengkel.</p>
+        </div>
+        <div class="feature-card">
+            <h3>Gasoline Resistance</h3>
+            <p>Aman dan tangguh. Tidak mudah kusam jika terkena tumpahan bensin.</p>
+        </div>
+    </section>
+
+    <section class="implementation">
+        <h2>HASIL APLIKASI</h2>
+        <p>Efek Wet Look maksimal untuk kendaraan Kamu.</p>
+        <div class="grid">
+            <a href="https://picsum.photos/seed/car1/800" target="_blank"><img src="https://picsum.photos/seed/car1/400" alt="Hasil Cat 1"></a>
+            <a href="https://picsum.photos/seed/car2/800" target="_blank"><img src="https://picsum.photos/seed/car2/400" alt="Hasil Cat 2"></a>
+            <a href="https://picsum.photos/seed/car3/800" target="_blank"><img src="https://picsum.photos/seed/car3/400" alt="Hasil Cat 3"></a>
+            <a href="https://picsum.photos/seed/car4/800" target="_blank"><img src="https://picsum.photos/seed/car4/400" alt="Hasil Cat 4"></a>
+            <a href="https://picsum.photos/seed/car5/800" target="_blank"><img src="https://picsum.photos/seed/car5/400" alt="Hasil Cat 5"></a>
+            <a href="https://picsum.photos/seed/car6/800" target="_blank"><img src="https://picsum.photos/seed/car6/400" alt="Hasil Cat 6"></a>
+        </div>
+    </section>
+
+    <section class="partners">
+        <h2>PARTNER & SERTIFIKASI</h2>
+        <p>Dipercaya oleh bengkel profesional di seluruh Indonesia.</p>
+        <div class="grid">
+            <a href="https://picsum.photos/seed/p1/800" target="_blank"><img src="https://picsum.photos/seed/p1/400" alt="Partner 1"></a>
+            <a href="https://picsum.photos/seed/p2/800" target="_blank"><img src="https://picsum.photos/seed/p2/400" alt="Partner 2"></a>
+            <a href="https://picsum.photos/seed/p3/800" target="_blank"><img src="https://picsum.photos/seed/p3/400" alt="Partner 3"></a>
+            <a href="https://picsum.photos/seed/p4/800" target="_blank"><img src="https://picsum.photos/seed/p4/400" alt="Partner 4"></a>
+        </div>
+    </section>
+
+    <section class="cta-section">
+        <h2>UPGRADE SEKARANG</h2>
+        <p>Pengiriman aman dengan ekstra packaging dari Bekasi.</p>
+        <a href="LINK_TOKOPEDIA_KAMU" class="btn btn-tokopedia">Pesan via Tokopedia</a>
+        <a href="LINK_SHOPEE_KAMU" class="btn btn-shopee">Pesan via Shopee</a>
+    </section>
+
+    <footer>
+        <div class="footer-logo-space">
+            <div class="logo-placeholder" style="border-color: #333; color: #333;">Logo Footer</div>
+        </div>
+        <p style="color: var(--primary-orange); font-weight: 900; margin-bottom: 10px; font-size: 14pt;">DEPO GARASI INDONESIA</p>
+        <div class="contact-item"><b>Alamat:</b> Jl. Taman Harapan Baru, Medan Satria, Pejuang, Bekasi.</div>
+        <div class="contact-item"><b>WhatsApp:</b> (+62) 819-0877-5817</div>
+        <div class="contact-item"><b>Email:</b> garasidepo@gmail.com</div>
+        <div class="contact-item"><b>Operasional:</b> Senin-Sabtu 09:00-17:00</div>
+        
+        <p style="font-size: 7pt; color: #555; text-align: center; margin-top: 30px; border-top: 1px solid #111; padding-top: 15px;">
+            Copyright 2026 @ Depo Garasi | Official Distributor MAKEPaint<br>
+            Data teknis merujuk pada website makepaint.co.id
+        </p>
+    </footer>
+</div>
+
+</body>
+</html>
