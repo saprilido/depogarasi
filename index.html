@@ -398,7 +398,6 @@
 
     // --- Bagian Tombol Tokopedia ---
     function openTokopedia() {
-        // Deteksi apakah pengunjung pakai Android
         var isAndroid = /android/i.test(navigator.userAgent || navigator.vendor || window.opera);
         var webUrl = "https://tk.tokopedia.com/ZS9svUSMe/"; 
 
@@ -411,7 +410,7 @@
                 window.location.href = webUrl;
             }, 1500);
         } else {
-            // Untuk iPhone (iOS) atau PC, biarkan web Tokopedia yang otomatis membuka aplikasinya
+            // Untuk iPhone (iOS) atau PC
             window.location.href = webUrl;
         }
     }
@@ -420,22 +419,19 @@
     // --- Bagian Tombol Shopee ---
     function openShopee() {
         var isAndroid = /android/i.test(navigator.userAgent || navigator.vendor || window.opera);
-        var webUrl = "https://shopee.co.id/depogarasi"; 
+        var webUrl = "https://id.shp.ee/CHC8z6Gb"; 
 
         if (isAndroid) {
-            // Trik Intent untuk Shopee Android
-            window.location.href = "intent://shopee.co.id/depogarasi#Intent;scheme=https;package=com.shopee.id;end";
+            // Trik Intent untuk Shopee Android menggunakan link pendek bawaan
+            window.location.href = "intent://id.shp.ee/CHC8z6Gb#Intent;scheme=https;package=com.shopee.id;end";
             
+            // Fallback jika aplikasi tidak terbuka
             setTimeout(function() {
                 window.location.href = webUrl;
             }, 1500);
         } else {
-            // Trik URL Scheme untuk iPhone (iOS)
-            window.location.href = "shopeeid://shopee.co.id/depogarasi";
-            
-            setTimeout(function() {
-                window.location.href = webUrl;
-            }, 1500);
+            // Untuk iPhone (iOS) atau pengunjung dari Laptop/PC
+            window.location.href = webUrl;
         }
     }
 </script>
