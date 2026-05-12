@@ -136,23 +136,56 @@
             font-size: 9pt;
         }
 
-        /* Section 2: Keunggulan (Warna Oranye Muda) */
+                /* Section 2: Keunggulan (Warna Oranye Muda) */
         .features {
             background-color: var(--light-orange);
             color: var(--text-dark);
         }
 
-        .feature-card {
-            background: white;
-            padding: 20px;
-            border-radius: 10px;
-            margin-bottom: 15px;
-            text-align: left;
-            border-left: 5px solid var(--primary-orange);
-            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+        /* Container Grid 2 Kolom */
+        .features .grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 15px;
+            margin-top: 20px;
         }
 
-        .feature-card h3 { color: var(--primary-orange); font-size: 13pt; margin-bottom: 5px; }
+        /* Desain Kotak Estetis */
+        .feature-card {
+            background: #ffffff;
+            padding: 20px 10px;
+            border-radius: 20px; /* Sudut membulat modern */
+            box-shadow: 0 10px 25px rgba(0,0,0,0.05); /* Bayangan halus */
+            text-align: center;
+            border: none;
+            transition: transform 0.3s;
+        }
+
+        /* Efek saat diklik */
+        .feature-card:active {
+            transform: scale(0.95);
+        }
+
+        /* Gaya Ikon Emoji */
+        .feature-icon {
+            font-size: 22pt;
+            margin-bottom: 10px;
+            display: block;
+        }
+
+        .feature-card h3 { 
+            color: var(--primary-orange); 
+            font-size: 11pt; 
+            margin-bottom: 5px; 
+            font-weight: 800;
+        }
+
+        .feature-card p {
+            font-size: 8.5pt;
+            color: #666;
+            margin: 0;
+            line-height: 1.3;
+        }
 
         /* Section 3: Hasil Aplikasi (Warna Lebih Muda) */
         .implementation {
@@ -308,26 +341,35 @@
         <a href="javascript:void(0);" onclick="openShopee()" class="btn btn-shopee" style="flex: 1;">Shopee</a>
     </div>
 </div>
-
-
-
     </section>
 
-    <section class="features">
+        <section class="features">
         <h2>KEUNGGULAN MAKEPAINT</h2>
-        <div class="feature-card">
-            <h3>High Nail Hardness</h3>
-            <p>Lapisan super keras! Sangat tahan terhadap goresan halus dan bekas kuku.</p>
-        </div>
-        <div class="feature-card">
-            <h3>Quick Dry & Dust Free</h3>
-            <p>Bebas debu hanya dalam 10-20 menit, menghemat waktu pengerjaan bengkel.</p>
-        </div>
-        <div class="feature-card">
-            <h3>Gasoline Resistance</h3>
-            <p>Aman dan tangguh. Tidak mudah kusam jika terkena tumpahan bensin.</p>
+        
+        <div class="grid">
+            <div class="feature-card">
+                <span class="feature-icon">💎</span>
+                <h3>Hardness</h3>
+                <p>Tahan goresan halus & benda tajam.</p>
+            </div>
+            <div class="feature-card">
+                <span class="feature-icon">⚡</span>
+                <h3>Quick Dry</h3>
+                <p>Cepat kering & bebas debu dalam 10-20 menit.</p>
+            </div>
+            <div class="feature-card">
+                <span class="feature-icon">⛽</span>
+                <h3>Gasoline</h3>
+                <p>Aman & tangguh dari tumpahan bensin.</p>
+            </div>
+            <div class="feature-card">
+                <span class="feature-icon">✨</span>
+                <h3>Wet Look</h3>
+                <p>Hasil kilap basah maksimal harian.</p>
+            </div>
         </div>
     </section>
+
 
     <section class="implementation">
         <h2>HASIL APLIKASI</h2>
