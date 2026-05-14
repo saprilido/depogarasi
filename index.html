@@ -337,6 +337,19 @@
     
     /* Transisi halus */
     transition: all 0.3s ease;
+	
+	/* Tambahan untuk menyembunyikan di awal */
+    opacity: 0;
+    visibility: hidden;
+    transform: translate(-50%, 20px); /* Posisinya agak turun ke bawah */
+    transition: all 0.4s cubic-bezier(0.68, -0.55, 0.265, 1.55); /* Efek pantulan halus */
+}
+
+/* Class baru yang akan dipicu oleh Javascript */
+.wa-sticky-pill.show-wa {
+    opacity: 1;
+    visibility: visible;
+    transform: translate(-50%, 0); /* Naik kembali ke posisi aslinya */
 }
 
 .wa-sticky-pill:hover {
@@ -350,7 +363,6 @@
     height: 20px;
     fill: white;
 }
-
 		
     </style>
 
@@ -567,6 +579,19 @@ src="https://www.facebook.com/tr?id=2034048184658201&ev=PageView&noscript=1"
     </svg>
     <span>Beli di WA Lebih Murah</span>
 </a>
+
+
+	<script>
+    // Memunculkan tombol WA setelah user scroll 300px ke bawah
+    window.addEventListener('scroll', function() {
+        var waButton = document.querySelector('.wa-sticky-pill');
+        if (window.scrollY > 300) {
+            waButton.classList.add('show-wa');
+        } else {
+            waButton.classList.remove('show-wa');
+        }
+    });
+</script>
 
 	
 </body>
