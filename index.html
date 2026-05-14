@@ -308,7 +308,6 @@
 
 
 	/* ***** WA BUTTON ***** */
-
 /* Desain Sticky Pill Button (Centered) */
 .wa-sticky-pill {
     position: fixed;
@@ -316,7 +315,7 @@
     left: 50%;
     transform: translateX(-50%); /* Membuatnya tepat di tengah horizontal */
     width: 90%; /* Lebar tombol menyesuaikan layar HP */
-    max-width: 300px; /* Batas lebar maksimal agar tidak terlalu panjang di tablet */
+    max-width: 280px; /* Batas lebar maksimal agar tidak terlalu panjang di tablet */
 	height: 40px;
     background-color: #25d366;
     color: white;
@@ -582,10 +581,10 @@ src="https://www.facebook.com/tr?id=2034048184658201&ev=PageView&noscript=1"
 
 
 	<script>
-    // Memunculkan tombol WA setelah user scroll 300px ke bawah
+    // Memunculkan tombol WA setelah user scroll 200px ke bawah
     window.addEventListener('scroll', function() {
         var waButton = document.querySelector('.wa-sticky-pill');
-        if (window.scrollY > 300) {
+        if (window.scrollY > 200) {
             waButton.classList.add('show-wa');
         } else {
             waButton.classList.remove('show-wa');
