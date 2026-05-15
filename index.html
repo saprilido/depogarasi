@@ -30,7 +30,7 @@
             --light-orange: #fff0e0;   /* Oranye Muda (Section Keunggulan) */
             --v-light-orange: #fffaf5; /* Oranye Lebih Muda (Section Hasil Aplikasi) */
             --partner-orange: #fff5ec; /* Oranye Partner */
-            --charcoal: #5C2A00; /* Putih */
+            --charcoal: #4f4e4e; /* Warna dasar website */
             --text-dark: #2d2d2d;
             --text-light: #f4f4f4;
         }
@@ -307,61 +307,116 @@
 }
 
 
-	/* ***** WA BUTTON ***** */
-/* Desain Sticky Pill Button (Centered) */
+	/* =========================================
+   WHATSAPP STICKY BUTTON
+   ========================================= */
+
+/* 1. Keadaan Awal (Sembunyi & Berbentuk Bulat) */
 .wa-sticky-pill {
     position: fixed;
     bottom: 25px;
     left: 50%;
-    transform: translateX(-50%); /* Membuatnya tepat di tengah horizontal */
-    width: 90%; /* Lebar tombol menyesuaikan layar HP */
-    max-width: 280px; /* Batas lebar maksimal agar tidak terlalu panjang di tablet */
-	height: 40px;
+    transform: translateX(-50%); /* Posisi tengah */
+    
+    /* Mulai dengan ukuran bulat sempurna */
+    width: 40px; 
+    height: 40px;
+    padding: 0;
+    
     background-color: #25d366;
     color: white;
-    padding: 15px 0;
-    border-radius: 50px; /* Bentuk Pill */
+    border-radius: 50px;
     display: flex;
     align-items: center;
     justify-content: center;
-    gap: 12px;
+    gap: 10px;
     text-decoration: none;
-    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-family: 'Segoe UI', Tahoma, Geneva, sans-serif;
     font-weight: bold;
-    font-size: 16px;
+    font-size: 14px;
     z-index: 9999;
-    
-    /* Efek Drop Shadow yang halus namun tegas */
     box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
     
-    /* Transisi halus */
-    transition: all 0.3s ease;
-	
-	/* Tambahan untuk menyembunyikan di awal */
+    /* Disembunyikan di awal sebelum scroll */
     opacity: 0;
     visibility: hidden;
-    transform: translate(-50%, 20px); /* Posisinya agak turun ke bawah */
-    transition: all 0.4s cubic-bezier(0.68, -0.55, 0.265, 1.55); /* Efek pantulan halus */
+    
+    /* Mencegah teks meluber saat tombol masih bulat */
+    overflow: hidden; 
+    white-space: nowrap;
 }
 
-/* Class baru yang akan dipicu oleh Javascript */
-.wa-sticky-pill.show-wa {
-    opacity: 1;
-    visibility: visible;
-    transform: translate(-50%, 0); /* Naik kembali ke posisi aslinya */
-}
-
-.wa-sticky-pill:hover {
-    background-color: #20ba5a;
-    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.4);
-}
-
-/* Mengatur ukuran icon agar tidak raksasa */
+/* Ukuran Icon */
 .wa-sticky-pill svg {
     width: 20px;
     height: 20px;
     fill: white;
+    flex-shrink: 0;
 }
+
+/* 2. Sembunyikan Teks di Awal */
+.wa-sticky-pill span {
+    opacity: 0;
+    visibility: hidden;
+    display: none;
+}
+
+/* 3. Kelas Pemicu dari Javascript (.show-wa) */
+.wa-sticky-pill.show-wa {
+    opacity: 1;
+    visibility: visible;
+    /* Panggil animasi masuk */
+    animation: popAndExpand 0.8s ease-out forwards;
+}
+
+/* 4. Teks Muncul Setelah Tombol Melebar */
+.wa-sticky-pill.show-wa span {
+    display: inline-block;
+    animation: textFadeIn 0.3s ease-out forwards;
+    animation-delay: 0.5s; /* Teks menunggu 0.5 detik sampai tombol selesai melebar */
+}
+
+/* 5. Keyframes: Animasi Menyembul Bulat -> Melebar */
+@keyframes popAndExpand {
+    0% {
+        opacity: 0;
+        transform: translate(-50%, 40px) scale(0.5); /* Dari bawah, mengecil */
+        width: 40px;
+    }
+    30% {
+        opacity: 1;
+        transform: translate(-50%, 0) scale(1.1); /* Menyembul bulat (efek mantul) */
+        width: 40px;
+    }
+    50% {
+        transform: translate(-50%, 0) scale(1);
+        width: 40px; /* Menetap sebentar sebagai bulat */
+    }
+    100% {
+        transform: translate(-50%, 0) scale(1);
+        width: 80%; 
+        max-width: 250px; /* Melebar ke samping menjadi Pil */
+    }
+}
+
+/* 6. Keyframes: Animasi Teks */
+@keyframes textFadeIn {
+    0% {
+        opacity: 0;
+        visibility: hidden;
+    }
+    100% {
+        opacity: 1;
+        visibility: visible;
+    }
+}
+
+/* 7. Efek Hover untuk Interaksi Lanjutan */
+.wa-sticky-pill.show-wa:hover {
+    background-color: #20ba5a;
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.4);
+}
+        
 		
     </style>
 
