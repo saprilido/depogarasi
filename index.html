@@ -9,20 +9,20 @@
 <link rel="icon" type="image/png" href="favicon.png">
     <link rel="apple-touch-icon" href="favicon.png">
 
-    <meta name="description" content="Distributor MAKEPaint MS41 di Bekasi. Pernis sultan harga bengkel dengan hasil wet look, anti gores (High Nail Hardness), dan cepat kering. Pesan sekarang!">
+    <meta name="description" content="Distributor MAKEPaint MS41 di Bekasi. Pernis clear coat sultan harga bengkel dengan hasil wet look, anti gores (High Nail Hardness), dan cepat kering. Pesan sekarang!">
     <meta name="keywords" content="pernis mobil, pernis motor, clear coat mobil, pernis makepaint ms41, makepaint bekasi, depo garasi, pernis sultan, harga pernis bengkel, pernis anti gores, pernis wet look, pernis cepat kering, cat otomotif bekasi, distributor makepaint indonesia, pernis tahan bensin, clear coat 4:1">
     <meta name="robots" content="index, follow">
     <meta name="author" content="Depo Garasi">
 
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://depogarasi.web.id/">
-    <meta property="og:title" content="Depo Garasi - Pernis Sultan Harga Bengkel">
+    <meta property="og:title" content="Depo Garasi - Coating Sultan Harga Bengkel">
     <meta property="og:description" content="Dapatkan hasil kilap maksimal (Wet Look) dengan MAKEPaint MS41. Distributor MAKEPaint Bekasi, pengiriman aman ke seluruh Indonesia.">
     <meta property="og:image" content="https://ik.imagekit.io/aify/depogarasi/Depogarasi-link.webp">
 
     <meta property="twitter:card" content="summary_large_image">
-    <meta property="twitter:title" content="Depo Garasi - Pernis Sultan Harga Bengkel">
-    <meta property="twitter:description" content="Pernis premium MAKEPaint MS41. Anti gores, tahan bensin, dan cepat kering. Cek promonya di Tokopedia & Shopee!">
+    <meta property="twitter:title" content="Depo Garasi - Coating Sultan Harga Bengkel">
+    <meta property="twitter:description" content="Coating premium MAKEPaint MS41. Anti gores, tahan bensin, dan cepat kering. Cek promonya di Tokopedia & Shopee!">
 
     <style>
         :root {
@@ -58,7 +58,7 @@
         /* 1. Header Logo Space (Warna Oranye) */
         .logo-space {
             width: 100%;
-            height: 85px;
+            height: 70px;
             display: flex;
             align-items: center;
             justify-content: center;
@@ -82,6 +82,70 @@
         h2 { font-size: 18pt; margin-bottom: 20px; font-weight: 700; }
         p { font-size: 11pt; margin-bottom: 15px; }
 
+
+        /* ===================================
+            PROMO BAR ======================== */
+.promo-bar {
+    background: linear-gradient(90deg, rgba(211, 47, 47, 0.8), rgba(244, 67, 54, 0.8), rgba(211, 47, 47, 0.8));
+    background-size: 200% auto;
+    color: #ffffff;
+    text-align: center;
+    padding: 10px 15px;
+    font-size: 10.5pt;
+    font-weight: 800;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 6px;
+    
+    /* LOCK POSITION PROMO BAR */
+    position: absolute; 
+    top: 0; /* Menempel tepat di atas gambar mobil */
+    left: 0; /* Menempel tepat di kiri */
+    z-index: 20; /* Selalu berada di atas gambar dan efek gelap */
+    /* ======================== */
+    
+    animation: shine 2s linear infinite;
+}
+
+.promo-note {
+    font-size: 8.5pt;
+    font-weight: normal;
+    font-style: italic;
+    background-color: rgba(255, 255, 255, 0.2);
+    padding: 2px 8px;
+    border-radius: 20px;
+    letter-spacing: 0.5px;
+}
+
+    /* Animasi Toa Bergetar */
+.vibrate-icon {
+    display: inline-block; /* Wajib agar bisa dianimasikan */
+    animation: handVibrate 1.5s infinite; /* Getar tiap x detik */
+    margin-right: 5px; /* Beri jarak sedikit */
+}
+
+@keyframes handVibrate {
+    0% { transform: rotate(0deg); }
+    5% { transform: rotate(15deg); }
+    10% { transform: rotate(-10deg); }
+    15% { transform: rotate(10deg); }
+    20% { transform: rotate(-5deg); }
+    25% { transform: rotate(0deg); }
+    100% { transform: rotate(0deg); } /* Berhenti sebentar */
+}
+
+
+        
+@keyframes shine {
+    to {
+        background-position: 200% center;
+    }
+}
+
+        
         /* Section 1: Hero Carousel */
         .hero-carousel {
             position: relative;
@@ -263,7 +327,7 @@
         /* Section 7: Footer Detail */
         footer {
             background-color: #333333; /* Warna footer */
-            padding: 25px 20px 80px 20px;
+            padding: 25px 20px 65px 20px;
             text-align: left;
             color: var(--text-light);
         }
@@ -465,9 +529,13 @@ src="https://www.facebook.com/tr?id=2034048184658201&ev=PageView&noscript=1"
              style="height: 45px; width: auto; object-fit: contain;">
     </a>
 </div>
-
-
+   
     <section class="hero-carousel">
+
+<div class="promo-bar" style="display: yes;">
+    <span class="vibrate-icon">📢</span> Promo Diskon 40Rb di Shopee/Tokopedia <span class="promo-note">*Promo terbatas</span>
+</div>
+        
         <div class="slides">
             <div class="slide active" style="background-image: linear-gradient(rgba(35,35,35,0.6), rgba(35,35,35,0.8)), url('https://ik.imagekit.io/aify/depogarasi/depogarasi-8.webp');"></div>
             <div class="slide" style="background-image: linear-gradient(rgba(35,35,35,0.6), rgba(35,35,35,0.8)), url('https://ik.imagekit.io/aify/depogarasi/depogarasi-9.webp');"></div>
