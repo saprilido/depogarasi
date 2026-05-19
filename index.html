@@ -18,7 +18,7 @@
     <meta property="og:url" content="https://depogarasi.web.id/">
     <meta property="og:title" content="Depo Garasi - Coating Sultan Harga Bengkel">
     <meta property="og:description" content="Dapatkan hasil kilap maksimal (Wet Look) dengan MAKEPaint MS41. Distributor MAKEPaint Bekasi, pengiriman aman ke seluruh Indonesia.">
-    <meta property="og:image" content="https://ik.imagekit.io/aify/depogarasi/Depogarasi-link.webp">
+    <meta property="og:image" content="https://ik.imagekit.io/aify/depogarasi/Depogarasi-link-1.webp">
 
     <meta property="twitter:card" content="summary_large_image">
     <meta property="twitter:title" content="Depo Garasi - Coating Sultan Harga Bengkel">
@@ -83,31 +83,38 @@
         p { font-size: 11pt; margin-bottom: 15px; }
 
 
-        /* ===================================
-            PROMO BAR ======================== */
-.promo-bar {
+        .promo-bar {
     background: linear-gradient(90deg, rgba(211, 47, 47, 0.8), rgba(244, 67, 54, 0.8), rgba(211, 47, 47, 0.8));
     background-size: 200% auto;
     color: #ffffff;
-    text-align: center;
     padding: 10px 15px;
     font-size: 10.5pt;
     font-weight: 800;
     width: 100%;
+    
+    /* KUNCI 1 BARIS & STATIS */
     display: flex;
     align-items: center;
     justify-content: center;
-    flex-wrap: wrap;
+    flex-wrap: nowrap; /* Paksa agar tidak turun ke baris baru */
+    white-space: nowrap; /* Kunci teks */
+    overflow: hidden; /* Cegah teks meluber ke luar batas layar */
     gap: 6px;
     
     /* LOCK POSITION PROMO BAR */
     position: absolute; 
-    top: 0; /* Menempel tepat di atas gambar mobil */
-    left: 0; /* Menempel tepat di kiri */
-    z-index: 20; /* Selalu berada di atas gambar dan efek gelap */
+    top: 0; 
+    left: 0; 
+    z-index: 20; 
     /* ======================== */
     
     animation: shine 2s linear infinite;
+}
+
+/* Teks utama: akan memendek jadi (...) jika layar HP kekecilan */
+.promo-text-main {
+    overflow: hidden;
+    text-overflow: ellipsis;
 }
 
 .promo-note {
@@ -118,13 +125,14 @@
     padding: 2px 8px;
     border-radius: 20px;
     letter-spacing: 0.5px;
+    flex-shrink: 0; /* KUNCI: Mencegah background badge ini penyok/gepeng di HP */
 }
 
-    /* Animasi Toa Bergetar */
+/* Animasi Toa Bergetar */
 .vibrate-icon {
-    display: inline-block; /* Wajib agar bisa dianimasikan */
-    animation: handVibrate 1.5s infinite; /* Getar tiap x detik */
-    margin-right: 5px; /* Beri jarak sedikit */
+    display: inline-block; 
+    animation: handVibrate 1.5s infinite; 
+    flex-shrink: 0; /* Mencegah ikon terpotong */
 }
 
 @keyframes handVibrate {
@@ -134,15 +142,11 @@
     15% { transform: rotate(10deg); }
     20% { transform: rotate(-5deg); }
     25% { transform: rotate(0deg); }
-    100% { transform: rotate(0deg); } /* Berhenti sebentar */
+    100% { transform: rotate(0deg); } 
 }
 
-
-        
 @keyframes shine {
-    to {
-        background-position: 200% center;
-    }
+    to { background-position: 200% center; }
 }
 
         
@@ -533,7 +537,9 @@ src="https://www.facebook.com/tr?id=2034048184658201&ev=PageView&noscript=1"
     <section class="hero-carousel">
 
 <div class="promo-bar" style="display: yes;">
-    <span class="vibrate-icon">📢</span> Diskon 40Rb di Shopee/Tokopedia <span class="promo-note">*Promo terbatas</span>
+    <span class="vibrate-icon">📢</span>
+    <span class="promo-text-main">Diskon 40Rb di Shopee/Tokopedia
+    <span class="promo-note">Promo terbatas</span>
 </div>
         
         <div class="slides">
