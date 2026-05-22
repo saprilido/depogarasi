@@ -6,7 +6,7 @@
     <link rel="canonical" href="https://depogarasi.web.id/" />
     <title>Depo Garasi - Coating Sultan Harga Bengkel | MAKEPaint MS41 Original</title>
 
-<link rel="icon" type="image/png" href="favicon.png">
+    <link rel="icon" type="image/png" href="favicon.png">
     <link rel="apple-touch-icon" href="favicon.png">
 
     <meta name="description" content="Distributor MAKEPaint MS41 di Bekasi. Pernis clear coat sultan harga bengkel dengan hasil wet look, anti gores (High Nail Hardness), dan cepat kering. Pesan sekarang!">
@@ -83,7 +83,9 @@
         p { font-size: 11pt; margin-bottom: 15px; }
 
 
-        .promo-bar {
+        /* ===================================
+            PROMO BAR ======================== */
+.promo-bar {
     background: linear-gradient(90deg, rgba(211, 47, 47, 0.8), rgba(244, 67, 54, 0.8), rgba(211, 47, 47, 0.8));
     background-size: 200% auto;
     color: #ffffff;
@@ -268,6 +270,7 @@
             background-color: var(--partner-orange);
             color: var(--text-dark);
             border-top: 1px solid #ffe0c2;
+            padding-bottom: 40px;
         }
 
         /* Grid Gambar Clickable */
@@ -480,10 +483,31 @@
 }
 
 /* 7. Efek Hover untuk Interaksi Lanjutan */
-.wa-sticky-pill.show-wa:hover {
+        .wa-sticky-pill.show-wa:hover {
     background-color: #20ba5a;
     box-shadow: 0 12px 25px rgba(0, 0, 0, 0.4);
 }
+
+
+/* TOMBOL KEMITRAAN */
+        .btn-kemitraan-partners {
+            display: inline-block;
+            margin-top: 25px;
+            padding: 12px 30px;
+            border: 2px solid var(--primary-orange);
+            color: var(--primary-orange);
+            text-decoration: none;
+            font-weight: 800;
+            font-size: 10.5pt;
+            border-radius: 50px;
+            transition: all 0.3s ease;
+            background: transparent;
+        }
+        
+        .btn-kemitraan-partners:hover {
+            background-color: var(--primary-orange);
+            color: #ffffff;
+        }
         
 		
     </style>
@@ -552,7 +576,6 @@ src="https://www.facebook.com/tr?id=2034048184658201&ev=PageView&noscript=1"
 
         <div class="hero-content">
     <div class="badge">5 YEARS GUARANTEE ★ PREMIUM QUALITY</div>
-    
     <h1 style="line-height: 1.1;">MAKEPaint</h1>
     
     <h2 style="color: rgba(255,255,255,0.9); font-size: 15pt; font-weight: 500; margin-bottom: 8px;">Coating Sultan, Harga Bengkel</h2>
@@ -613,7 +636,7 @@ src="https://www.facebook.com/tr?id=2034048184658201&ev=PageView&noscript=1"
     </section>
 
     <section class="partners">
-        <h2>PARTNERS</h2>
+        <h2>MAKEPAINT PARTNERS</h2>
         <p>MAKEPaint dipercaya oleh banyak brand profesional di Indonesia.</p>
         <div class="grid">
             <a href="https://ik.imagekit.io/aify/depogarasi/depogarasi-11.webp" target="_blank"><img src="https://ik.imagekit.io/aify/depogarasi/depogarasi-11.webp" alt="Partner 1"></a>
@@ -625,6 +648,9 @@ src="https://www.facebook.com/tr?id=2034048184658201&ev=PageView&noscript=1"
             <a href="https://ik.imagekit.io/aify/depogarasi/depogarasi-14.webp" target="_blank"><img src="https://ik.imagekit.io/aify/depogarasi/depogarasi-14.webp" alt="Partner 4"></a>
 
         </div>
+
+            <a href="/kemitraan.html" class="btn-kemitraan-partners">Peluang Kemitraan</a>
+        
     </section>
 
     <section class="cta-section">
@@ -636,7 +662,7 @@ src="https://www.facebook.com/tr?id=2034048184658201&ev=PageView&noscript=1"
 
     <footer>
         
-			<div class="footer-logo-space" style="margin-bottom: 15px;">
+		<div class="footer-logo-space" style="margin-bottom: 15px;">
     <img src="logo-depogarasi.png" 
          alt="Logo Footer Depo Garasi" 
          style="height: 35px; width: auto; object-fit: contain; opacity: 0.9;">
@@ -645,8 +671,12 @@ src="https://www.facebook.com/tr?id=2034048184658201&ev=PageView&noscript=1"
         <p style="color: var(--primary-orange); font-weight: 900; margin-bottom: 10px; font-size: 14pt;">Store Distributor MAKEPaint</p>
         <div class="contact-item"><b>Alamat:</b> Taman Harapan Baru, Medan Satria, Bekasi.</div>
         <div class="contact-item"><b>WhatsApp:</b> (+62) 819-0877-5817</div>
-        <div class="contact-item"><b>Email:</b> garasidepo@gmail.com</div>
         <div class="contact-item"><b>Operasional:</b> Senin-Sabtu 09:00-17:00</div>
+        <div class="contact-item" style="margin-top: 15px; border-top: 1px solid #444; padding-top: 10px; text-align: center;">
+        <a href="/kemitraan.html" style="color: var(--primary-orange); text-decoration: underline; font-weight: bold; font-size: 10pt;">
+                ► Peluang Usaha & Kemitraan Bengkel (B2B) ◄
+            </a>
+        </div>
         
         <p style="font-size: 8pt; color: #aaa; text-align: center; margin-top: 30px; border-top: 1px solid #444; padding-top: 10px;">
     Copyright 2026 @ Depo Garasi | Store Distributor MAKEPaint<br>
@@ -676,7 +706,7 @@ src="https://www.facebook.com/tr?id=2034048184658201&ev=PageView&noscript=1"
         var webUrl = "https://tk.tokopedia.com/ZS9svUSMe/"; 
 
         if (isAndroid) {
-            // Trik khusus Android agar link pendek terbaca di aplikasi Tokopedia
+    // Trik khusus Android agar link pendek terbaca di aplikasi Tokopedia
             window.location.href = "intent://tk.tokopedia.com/ZS9svUSMe/#Intent;scheme=https;package=com.tokopedia.tkpd;end";
             
             // Fallback jika tidak punya app Tokopedia
