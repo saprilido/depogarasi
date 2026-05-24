@@ -85,40 +85,51 @@
 
         /* ===================================
             PROMO BAR ======================== */
+
 .promo-bar {
     background: linear-gradient(90deg, rgba(211, 47, 47, 0.8), rgba(244, 67, 54, 0.8), rgba(211, 47, 47, 0.8));
     background-size: 200% auto;
     color: #ffffff;
-    padding: 10px 15px;
+    padding: 10px 0;
     font-size: 10.5pt;
     font-weight: 800;
     width: 100%;
     
-    /* KUNCI 1 BARIS & STATIS */
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    flex-wrap: nowrap; /* Paksa agar tidak turun ke baris baru */
-    white-space: nowrap; /* Kunci teks */
-    overflow: hidden; /* Cegah teks meluber ke luar batas layar */
-    gap: 6px;
+    /* KUNCI REL PREVIEW */
+    overflow: hidden;
+    white-space: nowrap;
+    display: block;
     
     /* LOCK POSITION PROMO BAR */
     position: absolute; 
     top: 0; 
     left: 0; 
     z-index: 20; 
-    /* ======================== */
     
     animation: shine 2s linear infinite;
 }
 
-/* Teks utama: akan memendek jadi (...) jika layar HP kekecilan */
-.promo-text-main {
-    overflow: hidden;
-    text-overflow: ellipsis;
+/* REL JALAN */
+.promo-track {
+    display: inline-flex;
+    white-space: nowrap;
+    animation: marquee-infinite 10s linear infinite; /* Angka 15s adalah kecepatan */
 }
 
+/* PEMBUNGKUS TEKS & IKON */
+.promo-item {
+    display: inline-flex;
+    align-items: center;
+    padding-right: 15px;
+}
+
+/* Efek Coretan Harga */
+.promo-text-main del {
+    opacity: 0.7;
+    margin: 0 4px;
+}
+
+/* Badge Note (Latar Transparan) */
 .promo-note {
     font-size: 8.5pt;
     font-weight: normal;
@@ -127,14 +138,15 @@
     padding: 2px 8px;
     border-radius: 20px;
     letter-spacing: 0.5px;
-    flex-shrink: 0; /* KUNCI: Mencegah background badge ini penyok/gepeng di HP */
+    margin-left: 8px; /* Memberi jarak dengan teks utama */
+    display: inline-block; /* Memastikan background tidak gepeng */
 }
 
-/* Animasi Toa Bergetar */
+/* ==== ANIMASI TOA BERGETAR ==== */
 .vibrate-icon {
-    display: inline-block; 
+    display: inline-block;
     animation: handVibrate 1.5s infinite; 
-    flex-shrink: 0; /* Mencegah ikon terpotong */
+    margin-right: 6px;
 }
 
 @keyframes handVibrate {
@@ -146,9 +158,16 @@
     25% { transform: rotate(0deg); }
     100% { transform: rotate(0deg); } 
 }
+/* =================================== */
 
 @keyframes shine {
     to { background-position: 200% center; }
+}
+
+/* ANIMASI UTAMA JALAN */
+@keyframes marquee-infinite {
+    0% { transform: translate3d(0, 0, 0); }
+    100% { transform: translate3d(-50%, 0, 0); }
 }
 
         
@@ -560,11 +579,28 @@ src="https://www.facebook.com/tr?id=2034048184658201&ev=PageView&noscript=1"
    
     <section class="hero-carousel">
 
-<div class="promo-bar" style="display: yes;">
-    <span class="vibrate-icon">📢</span>
-    <span class="promo-text-main">Diskon 40Rb di Shopee/Tokopedia
-    <span class="promo-note">Promo terbatas</span>
+
+
+<div class="promo-bar">
+    <div class="promo-track">
+        
+        <!-- Kalimat 1 -->
+        <div class="promo-item">
+            <span class="vibrate-icon">📢</span>
+            <span class="promo-text-main">PROMO: <b>Rp170rb-an/Liter</b> dari <del>Rp210rb</del> (Hemat 40rb + Bebas Ongkir)</span>
+            <span class="promo-note">Promo di Tokopedia/Shopee</span>
+        </div>
+        
+        <!-- Kalimat 2 (Duplikat untuk Looping) -->
+        <div class="promo-item">
+            <span class="vibrate-icon">📢</span>
+            <span class="promo-text-main">PROMO: <b>Rp170rb-an/Liter</b> dari <del>Rp210rb</del> (Hemat 40rb + Bebas Ongkir)</span>
+            <span class="promo-note">Promo di Tokopedia/Shopee</span>
+        </div>
+        
+    </div>
 </div>
+        
         
         <div class="slides">
             <div class="slide active" style="background-image: linear-gradient(rgba(35,35,35,0.6), rgba(35,35,35,0.8)), url('https://ik.imagekit.io/aify/depogarasi/depogarasi-8.webp');"></div>
